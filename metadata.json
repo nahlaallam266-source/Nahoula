@@ -1,0 +1,6 @@
+{
+  "name": "يومي",
+  "description": "تطبيق شخصي أنيق يجمع الشغل والعبادة والأذكار والعناية بالبشرة في مكان واحد بتصميم عربي ناعم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
